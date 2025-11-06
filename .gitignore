@@ -1,0 +1,9 @@
+# Ignore everything
+*
+# Allow Git to recurse into directories
+!*/
+# But track .tex and .pdf files anywhere
+!*.tex
+!*.pdf
+# Keep the .gitignore itself
+!.gitignore

@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.11.5)  5 NOV 2025 19:20
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.11.5)  5 NOV 2025 19:40
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**c:/Users/ezequ/Downloads/T05-2025(1).tex
-(c:/Users/ezequ/Downloads/T05-2025(1).tex
+**c:/Users/ezequ/Downloads/Tarea/T05-2025(1).tex
+(c:/Users/ezequ/Downloads/Tarea/T05-2025(1).tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-10-24>
 (c:/texlive/2025/texmf-dist/tex/latex/extsizes/extarticle.cls
@@ -368,11 +368,20 @@ File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
 LaTeX Font Info:    Trying to load font information for U+rsfs on input line 57.
  (c:/texlive/2025/texmf-dist/tex/latex/jknapltx/ursfs.fd
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
+)
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 68.
+ (c:/texlive/2025/texmf-dist/tex/latex/psnfss/ts1ptm.fd
+File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 ) [1
 
 {c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2025/texmf-dist/fonts/enc/dvips/base/8r.enc}]
-Overfull \hbox (11.1885pt too wide) in paragraph at lines 129--130
-[]\OT1/ptm/m/n/14.4 Jon[]as tiene un conejo al que apoda Che[]nol Bunny[]no. El Che[]nol Bunny[]no
+Overfull \hbox (12.65639pt too wide) in paragraph at lines 129--130
+[]\OT1/ptm/m/n/14.4 Jon[]^^P?`\TS1/ptm/m/n/14.4 ½\OT1/ptm/m/n/14.4 s tiene un conejo al que apoda Che[]^^P?`\TS1/ptm/m/n/14.4 ½\OT1/ptm/m/n/14.4 ol Bunny[]^^P?`\TS1/ptm/m/n/14.4 ½\OT1/ptm/m/n/14.4 o. El Che[]^^P?`\TS1/ptm/m/n/14.4 ½\OT1/ptm/m/n/14.4 ol
+ []
+
+
+Overfull \hbox (0.41673pt too wide) in paragraph at lines 131--132
+\OT1/ptm/m/n/14.4 Bunny[]^^P?`\TS1/ptm/m/n/14.4 ½\OT1/ptm/m/n/14.4 o \OT1/ptm/b/n/14.4 no \OT1/ptm/m/n/14.4 se come las piezas una vez sep-a-radas y no puede romper
  []
 
 [2] [3] (./T05-2025(1).aux)
@@ -382,15 +391,15 @@ L3 programming layer <2025-10-24>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 5220 strings out of 467538
- 85776 string characters out of 5423725
- 503757 words of memory out of 5000000
- 34007 multiletter control sequences out of 15000+600000
- 636620 words of font info for 65 fonts, out of 8000000 for 9000
+ 5244 strings out of 467538
+ 86179 string characters out of 5423725
+ 502757 words of memory out of 5000000
+ 34026 multiletter control sequences out of 15000+600000
+ 637559 words of font info for 68 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 59i,7n,67p,503b,286s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 59i,7n,67p,529b,286s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/urw/times/utmb8a.pfb><c:/texlive/2025/texmf-dist/fonts/type1/urw/times/utmr8a.pfb>
-Output written on T05-2025(1).pdf (3 pages, 99250 bytes).
+Output written on T05-2025(1).pdf (3 pages, 102178 bytes).
 PDF statistics:
  60 PDF objects out of 1000 (max. 8388607)
  36 compressed objects within 1 object stream
