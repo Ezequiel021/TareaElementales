@@ -1,0 +1,65 @@
+\documentclass{article}
+\usepackage[spanish]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{fancyhdr}
+\geometry{letterpaper, margin=.7in}
+
+% Edita rápido el ejercicio y la tarea
+\newcommand{\ntarea}{6}
+\newcommand{\nejercicio}{1}
+
+\newtheorem{theorem}{Ejercicio}
+
+\begin{document}
+
+\pagestyle{fancy}
+\lhead{Ejercicio \nejercicio}
+\chead{Matemáticas Elementales}
+\rhead{Tarea \ntarea}
+
+\thispagestyle{empty}
+\begin{large}
+    \noindent Tarea \ntarea, Matem\'aticas Elementales \\ 
+    Ejercicio \nejercicio \\
+\end{large}
+\rule{180mm}{0.4mm} \\
+Jesús Ezequiel Ramos Moreno. Licenciatura en Computación Matemática\\
+José Enrique Sánchez Martínez. Licenciatura en Matemáticas\\
+Óscar Chávez. Licenciatura en Computación Matemática\\
+Héctor Javier Sánchez Salazar. Licenciatura en Computación Matemática\\
+\rule{180mm}{0.4mm} \\
+\textbf{Ejercicio \nejercicio.}\\
+% Enunciado del ejercicio
+Enunciado del ejercicio\\
+\rule{180mm}{0.4mm}\\ 
+% Nombre del autor
+Ejercicio redactado por Jesús Ezequiel Ramos Moreno.
+
+\begin{proof}
+    Probaremos que \(R\) es una relación de equivalencia. Sean \((a, b), (c, d)\) elementos de \(A\times A\) y supongamos que \([(a,b), (c,d)] \in R\).
+    \begin{itemize}
+        \item \textbf{Reflexividad.} Es claro que \([(a, b), (a, b)]\) pertenece a la relación \(R\), dado que \(a + b = a + b\). Además, \(R \neq \emptyset\).
+        
+        \item \textbf{Simetría.} Veamos que \([(c, d), (a, b)]\) pertenece a la relación \(R\):
+        \[
+        [(a,b), (c,d)] \implies a + d = b + c \implies b + c = a + d \implies [(c,d), (a,b)].
+        \]
+        \item \textbf{Transitividad.} Sea \((e, f) \in A \times A\) tal que \([(a,b), (e, f)] \in R\). Veamos que \([(c, d), (e, f)] \in R\):
+        \[
+        [(a,b), (e, f)] \in R \implies a + b = e + f.
+        \]
+        Como \([(a,b), (c, d)] \in R\), entonces \(a + b = c + d = e + f\), por lo tanto,
+        \[
+            c + d = e + f \implies [(c,d), (e, f)] \in R.
+        \]
+    \end{itemize}
+    Puesto que la relación \(R\) es no vacía, reflexiva, transitiva y simétrica, se sigue que ella es una relación de equivalencia.
+\end{proof}
+
+\end{document}
